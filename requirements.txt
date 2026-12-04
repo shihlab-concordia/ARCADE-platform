@@ -1,0 +1,14 @@
+# analysis
+numpy>=1.24
+matplotlib>=3.7
+
+# pulse generator client
+pyserial>=3.5
+
+# pump server
+flask>=2.3
+
+# Opentrons protocols execute on the OT-2; install only to simulate them locally
+# opentrons==6.3.1
+
+# The CETONI SDK (qmixsdk) is a vendor installation, not available from PyPI.

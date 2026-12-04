@@ -1,0 +1,99 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper."
+type: software
+title: "ARCADE: instrument control and analysis code"
+abstract: >-
+  Control and analysis code for ARCADE, an automated robotic continuous arrayed droplet
+  electroporator for CRISPR screening in primary human T cells. Includes Opentrons OT-2
+  protocols, ESP32 pulse-generator firmware, the CETONI syringe-pump control server and the
+  droplet carryover analysis pipeline.
+keywords:
+  - CRISPR
+  - droplet microfluidics
+  - electroporation
+  - laboratory automation
+  - primary human T cells
+  - arrayed screening
+authors:
+  - family-names: Deng
+    given-names: Zhiyang
+    affiliation: "Centre for Applied Synthetic Biology and Department of Electrical and Computer Engineering, Concordia University, Montreal, Quebec, Canada"
+  - family-names: Rahbari
+    given-names: Niloufar
+    affiliation: "Centre for Applied Synthetic Biology and Department of Electrical and Computer Engineering, Concordia University, Montreal, Quebec, Canada"
+  - family-names: Little
+    given-names: "Samuel R."
+    affiliation: "Centre for Applied Synthetic Biology and Department of Electrical and Computer Engineering, Concordia University, Montreal, Quebec, Canada"
+  - family-names: Gholizadeh
+    given-names: Fatemeh
+    affiliation: "Department of Biology, Concordia University, Montreal, Quebec, Canada"
+  - family-names: Hajiaghayi
+    given-names: Mehri
+    affiliation: "Department of Biology, Concordia University, Montreal, Quebec, Canada"
+  - family-names: Cloarec-Ung
+    given-names: "Fanny-Mei"
+    affiliation: "Institut de Recherche en Immunologie et en Cancerologie, Universite de Montreal, Montreal, Quebec, Canada"
+  - family-names: Sinha
+    given-names: Hugo
+    affiliation: "Drop Genie, Inc., Boston, Massachusetts, United States"
+  - family-names: Hirukawa
+    given-names: Alison
+    affiliation: "Drop Genie, Inc., Boston, Massachusetts, United States"
+  - family-names: Cuella-Martin
+    given-names: Raquel
+    affiliation: "Department of Human Genetics, McGill University, Montreal, Quebec, Canada"
+  - family-names: Knapp
+    given-names: "David J. H. F."
+    affiliation: "Institut de Recherche en Immunologie et en Cancerologie, Universite de Montreal, Montreal, Quebec, Canada"
+  - family-names: Darlington
+    given-names: "Peter J."
+    affiliation: "Department of Biology, Concordia University, Montreal, Quebec, Canada"
+  - family-names: Shih
+    given-names: "Steve C. C."
+    affiliation: "Centre for Applied Synthetic Biology and Department of Electrical and Computer Engineering, Concordia University, Montreal, Quebec, Canada"
+    email: steve.shih@concordia.ca
+contact:
+  - family-names: Shih
+    given-names: "Steve C. C."
+    email: steve.shih@concordia.ca
+license: MIT
+repository-code: "https://github.com/shihmicrolab/arcade-platform"
+version: 1.0.0
+date-released: 2026-12-03
+# After the first Zenodo release, paste the version DOI here:
+# identifiers:
+#   - type: doi
+#     value: 10.5281/zenodo.XXXXXXX
+#     description: "Archived snapshot of version 1.0.0"
+preferred-citation:
+  type: article
+  title: "ARCADE: Automated Robotic Continuous Arrayed Droplet Electroporation Platform for CRISPR Screening in Primary Human T cells"
+  authors:
+    - family-names: Deng
+      given-names: Zhiyang
+    - family-names: Rahbari
+      given-names: Niloufar
+    - family-names: Little
+      given-names: "Samuel R."
+    - family-names: Gholizadeh
+      given-names: Fatemeh
+    - family-names: Hajiaghayi
+      given-names: Mehri
+    - family-names: Cloarec-Ung
+      given-names: "Fanny-Mei"
+    - family-names: Sinha
+      given-names: Hugo
+    - family-names: Hirukawa
+      given-names: Alison
+    - family-names: Cuella-Martin
+      given-names: Raquel
+    - family-names: Knapp
+      given-names: "David J. H. F."
+    - family-names: Darlington
+      given-names: "Peter J."
+    - family-names: Shih
+      given-names: "Steve C. C."
+  journal: "Nature Communications"
+  year: 2026
+  # doi: 10.1038/s41467-0XX-XXXXX-X
+

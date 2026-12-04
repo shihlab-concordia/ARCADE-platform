@@ -1,0 +1,66 @@
+
+control_aln_window                  -------------NNNNNNGCGGCTTCGCCTTCGTTCGCTTTCNCGACAA
+edited                              NNNNNNNNNNNNNNNNNNNNNNGNNTCGCNTTCGTTCGCTTTCACGACAA
+
+control_aln_window                  GCGCGACGCTGAGGACGCTATGGATGCCATG-------------------
+edited                              GCGCGACGNTNAGGANGCTATGNNTNNNNTGGACGGGGCCGTGCTGGACG
+
+control_aln_window                  --------------------------------------------------
+edited                              GCCGCGAGCTGCGGGTGCAAATGGCGCGCTACGGCCGCCCTCCAGATTCA
+
+control_aln_window                  --------------------------------------------------
+edited                              CACCACAGCCGCCGGGGACCGCCACCCCGCAGGTACGGGGGCGGNGGCTA
+
+control_aln_window                  --------------------------------------------------
+edited                              CGGACGCCGGNGCNGCAGGTAAACGGGNCTGAGGGGACNGNNNGAGGNGN
+
+control_aln_window                  --------------------------------------------------
+edited                              GNNGNGCGNCNNNNNNNCCNNNNNNNNNNNNNANNNNCNNNGNNNNNNNN
+
+control_aln_window                  --------------------------------------------------
+edited                              NNNNGNGGNCCCCGGNNGGGGGGGGGGGGNNNNNNNNNNNNNNNTNNGNN
+
+control_aln_window                  --------------------------------------------------
+edited                              ACCCTTNGGNCNNNCCCNGGNNNNNTTTNNNNNNNNNNNNGNNNNNNNNN
+
+control_aln_window                  --------------------------------------------------
+edited                              NNNTNGNCCCGGNNNTTTNGNCCNNCCCNNNNNNNNANNNCCCCCCNCCN
+
+control_aln_window                  --------------------------------------------------
+edited                              NNNNNNNNNNNNNAAAANGGGNNNNNNGGNGGGNNNAAAAAANNGGNGGN
+
+control_aln_window                  --------------------------------------------------
+edited                              CCNNGNNNNGGNNNCCCCCGNGNNNNGNNCCCNCCCCCCCNTTNCNNGGA
+
+control_aln_window                  --------------------------------------------------
+edited                              AANNNNNCCCCCNNTTNNNTTTTNNNNNNNNNNNNNNNNNNNNNNNNNNN
+
+control_aln_window                  --------------------------------------------------
+edited                              NNNNNNCCNNNNNNNNNNNNCCCNNGGNNNNGGGNCCCNNTNCNNGGGNN
+
+control_aln_window                  --------------------------------------------------
+edited                              NNNNNNNNNNNTTTNNNNNTAANNNNNNNNTTNAAANNTNNGGGCCCCNN
+
+control_aln_window                  --------------------------------------------------
+edited                              NCTTTTNTTTTNTNNNTTNNGGNNNGNNCCTTNAAGNNNNNNNNNNCCNG
+
+control_aln_window                  --------------------------------------------------
+edited                              NNNGNNGGGCNNNNNGNCCANGNCCCTNNNNGGNNNNNNNNAAANTNNNN
+
+control_aln_window                  --------------------------------------------------
+edited                              TTNNCNNNGNNNNNNNCCCCNNNNNNNNNNCNNNNNNCNCTNCCCCCCNN
+
+control_aln_window                  --------------------------------------------------
+edited                              GGNNCCNNANNNNNNANNNCAANNNNNNNNNNNNNNAAANNNNNNNGNNN
+
+control_aln_window                  --------------------------------------------------
+edited                              NNANCCNNNNNGANNNNTTTNNNNNTNNNNCNNTTNNNNNGNNNNNNNGN
+
+control_aln_window                  --------------------------------------------------
+edited                              NTNGNNNNNNNNCNCNNNNNNNTANNNNNAANNNNNNNNNCNNNNNNNNN
+
+control_aln_window                  ------------
+edited                              NNNNNNGNGNNN
+
+
+

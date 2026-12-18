@@ -29,7 +29,7 @@ authors:
     affiliation: "Department of Biology, Concordia University, Montreal, Quebec, Canada"
   - family-names: Hajiaghayi
     given-names: Mehri
-    affiliation: "Department of Biology, Concordia University, Montreal, Quebec, Canada"
+    affiliation: "Department of Biology, Concordia University, Montreal, Quebec, Canada; Department of Human Genetics, McGill University, Montreal, Quebec, Canada"
   - family-names: Cloarec-Ung
     given-names: "Fanny-Mei"
     affiliation: "Institut de Recherche en Immunologie et en Cancerologie, Universite de Montreal, Montreal, Quebec, Canada"
@@ -57,9 +57,9 @@ contact:
     given-names: "Steve C. C."
     email: steve.shih@concordia.ca
 license: MIT
-repository-code: "https://github.com/shihmicrolab/arcade-platform"
+repository-code: "https://github.com/shihlab-concordia/ARCADE-platform"
 version: 1.0.0
-date-released: 2026-12-03
+date-released: 2026-12-18
 # After the first Zenodo release, paste the version DOI here:
 # identifiers:
 #   - type: doi
@@ -67,7 +67,7 @@ date-released: 2026-12-03
 #     description: "Archived snapshot of version 1.0.0"
 preferred-citation:
   type: article
-  title: "ARCADE: Automated Robotic Continuous Arrayed Droplet Electroporation Platform for CRISPR Screening in Primary Human T cells"
+  title: "ARCADE: Automated Robotic Continuous Arrayed Droplet Electroporator for CRISPR Screening in Primary Human T cells"
   authors:
     - family-names: Deng
       given-names: Zhiyang
